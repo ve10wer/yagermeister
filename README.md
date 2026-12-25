@@ -1,10 +1,10 @@
 # YAGERMEISTER 1.0.0 — GTA VI on PC
 
-**Release coming soon / Релиз уже скоро**
+**Release coming soon**
 
 **ENGLISH**
 
-Introducing YAGERMEISTER, a new unofficial Windows compatibility project designed to run the Xbox Series version of GTA VI on PC.
+Introducing YAGERMEISTER, a new unofficial Windows compatibility project designed to run the Xbox Series S and Xbox Series X versions of GTA VI on PC, with graphics profiles inspired by Xbox Series S, Xbox Series X, and PS5 Pro.
 
 What's new:
 - Completely redesigned launcher interface.
@@ -24,7 +24,9 @@ YAGERMEISTER is not an official Rockstar Games PC port. No game files are distri
 
 **РУССКИЙ**
 
-Представляем YAGERMEISTER — новый неофициальный проект, предназначенный для запуска версии GTA VI для Xbox Series на Windows.
+**Релиз уже скоро**
+
+Представляем YAGERMEISTER — новый неофициальный проект, предназначенный для запуска версий GTA VI для Xbox Series S и Xbox Series X на Windows с графическими профилями Xbox Series S, Xbox Series X и PS5 Pro.
 
 Что нового:
 - Полностью переработанный интерфейс лаунчера.
