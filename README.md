@@ -2,6 +2,8 @@
 
 **Release coming soon**
 
+Join to Fluxer - [https://fluxer.gg/6kDfydxw](https://fluxer.gg/6kDfydxw)
+
 **ENGLISH**
 
 Introducing YAGERMEISTER, a new unofficial Windows compatibility project designed to run the Xbox Series S and Xbox Series X versions of the game on PC, with graphics profiles inspired by Xbox Series S, Xbox Series X, and PS5 Pro.
@@ -25,6 +27,8 @@ YAGERMEISTER is not an official PC port and is not affiliated with the game’s 
 **РУССКИЙ**
 
 **Релиз уже скоро**
+
+Join to Fluxer - [https://fluxer.gg/6kDfydxw](https://fluxer.gg/6kDfydxw)
 
 Представляем YAGERMEISTER — новый неофициальный проект, предназначенный для запуска версий игры для Xbox Series S и Xbox Series X на Windows с графическими профилями Xbox Series S, Xbox Series X и PS5 Pro.
 
