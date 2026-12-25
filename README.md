@@ -1,10 +1,10 @@
-# YAGERMEISTER 1.0.0 — GTA VI on PC
+# YAGERMEISTER 1.0.0 — Windows compatibility project
 
 **Release coming soon**
 
 **ENGLISH**
 
-Introducing YAGERMEISTER, a new unofficial Windows compatibility project designed to run the Xbox Series S and Xbox Series X versions of GTA VI on PC, with graphics profiles inspired by Xbox Series S, Xbox Series X, and PS5 Pro.
+Introducing YAGERMEISTER, a new unofficial Windows compatibility project designed to run the Xbox Series S and Xbox Series X versions of the game on PC, with graphics profiles inspired by Xbox Series S, Xbox Series X, and PS5 Pro.
 
 What's new:
 - Completely redesigned launcher interface.
@@ -18,7 +18,7 @@ What's new:
 
 Our next development focus is performance optimization, higher FPS, and smoother frame pacing without sacrificing visual quality.
 
-YAGERMEISTER is not an official Rockstar Games PC port. No game files are distributed. Performance and compatibility testing are ongoing. GPLv3 license and required notices are retained.
+YAGERMEISTER is not an official PC port and is not affiliated with the game’s developers. No game files are distributed. Performance and compatibility testing are ongoing. GPLv3 license and required notices are retained.
 
 ---
 
@@ -26,7 +26,7 @@ YAGERMEISTER is not an official Rockstar Games PC port. No game files are distri
 
 **Релиз уже скоро**
 
-Представляем YAGERMEISTER — новый неофициальный проект, предназначенный для запуска версий GTA VI для Xbox Series S и Xbox Series X на Windows с графическими профилями Xbox Series S, Xbox Series X и PS5 Pro.
+Представляем YAGERMEISTER — новый неофициальный проект, предназначенный для запуска версий игры для Xbox Series S и Xbox Series X на Windows с графическими профилями Xbox Series S, Xbox Series X и PS5 Pro.
 
 Что нового:
 - Полностью переработанный интерфейс лаунчера.
@@ -40,4 +40,4 @@ YAGERMEISTER is not an official Rockstar Games PC port. No game files are distri
 
 Следующий этап разработки — оптимизация производительности, повышение FPS и стабильности кадров без ухудшения качества изображения.
 
-YAGERMEISTER не является официальным ПК-портом Rockstar Games. Игровые файлы не распространяются. Тестирование производительности и совместимости продолжается. Лицензия GPLv3 и обязательные уведомления сохранены.
+YAGERMEISTER не является официальным ПК-портом и не связан с разработчиками игры. Игровые файлы не распространяются. Тестирование производительности и совместимости продолжается. Лицензия GPLv3 и обязательные уведомления сохранены.
